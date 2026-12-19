@@ -22,3 +22,5 @@ server/.env
 
 # Gateway deployment secrets
 deploy/secrets/
+
+*.tsbuildinfo
